@@ -13,8 +13,9 @@ Contemnt
     to the server list below. 
     -->
     <servers>
-      <server serverName="SCOWEBQA">qa1.shaneco.com</server>
-      <server serverName="SCOWE2QA">qa2.shaneco.com</server>
+      <server serverName="SCOWB1PD">prod1.shaneco.com</server>
+      <server serverName="SCOWB2PD">prod2.shaneco.com</server>
+      <server serverName="SCOWB3PD">prod3.shaneco.com</server>
     </servers>
   </distributedCall>
 ```
